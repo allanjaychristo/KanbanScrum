@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kanban Scrum</title> 
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Kanban Scrum</h1>
+    <div class="top-controls">
+      <button id="rolesBtn">Papéis do Scrum</button>
+      <button id="newBoardBtn">+ Nova Coluna</button>
+      <button id="resetBtn">🗑️ Limpar Tudo</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="board-area" id="boardArea" aria-label="Quadro Kanban"></section>
+  </main>
+
+  <div class="add-task-bar">
+    <button id="addTaskBtn">+ Adicionar Tarefa</button>
+  </div>
+
+  <button class="floating-btn" id="floatingAddBtn">+</button>
+
+  <div id="taskModal" class="modal hidden">
+    <div class="modal-content">
+      <h3 id="modalTitle">Nova Tarefa</h3>
+      <label>Título</label>
+      <input id="taskTitle" type="text" placeholder="Título da tarefa..." />
+      <label>Descrição</label>
+      <textarea id="taskDesc" placeholder="Descrição da tarefa..."></textarea>
+      <label>Coluna</label>
+      <select id="taskBoard"></select>
+      <div class="modal-actions">
+        <button id="saveTaskBtn">Salvar</button>
+        <button id="cancelTaskBtn">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="rolesModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Papéis do Scrum</h3>
+      <p><strong>Product Owner (PO):</strong> Define prioridades, mantém o backlog e representa o cliente.</p>
+      <p><strong>Scrum Master (SM):</strong> Remove impedimentos, facilita o processo e garante práticas ágeis.</p>
+      <p><strong>Dev Team:</strong> Desenvolve, implementa e entrega incrementos de valor.</p>
+      <div class="modal-actions">
+        <button id="closeRolesBtn">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
